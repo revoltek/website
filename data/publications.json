@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "metrics": {
-  "refereed_papers": 224,
+  "refereed_papers": 226,
   "first_author_papers": 23,
-  "coauthor_papers": 201,
-  "citations": 15769,
+  "coauthor_papers": 203,
+  "citations": 15918,
   "h_index": 63
  },
  "first_author": [
@@ -29,7 +29,7 @@
    "page": "A154",
    "doi": "10.1051/0004-6361/202658988",
    "arxiv": "2602.18294",
-   "citations": 5,
+   "citations": 6,
    "doctype": "article"
   },
   {
@@ -44,7 +44,7 @@
     "Brunetti, Gianfranco"
    ],
    "year": "2026",
-   "pub": "Advancing Astrophysics with the SKA I",
+   "pub": "Advancing Astrophysics with the SKA - II",
    "volume": "",
    "page": "128",
    "doi": "10.48550/arXiv.2606.26005",
@@ -118,7 +118,7 @@
    "page": "A165",
    "doi": "10.1051/0004-6361/202245389",
    "arxiv": "2301.12724",
-   "citations": 58,
+   "citations": 59,
    "doctype": "article"
   },
   {
@@ -201,7 +201,7 @@
    "page": "A104",
    "doi": "10.1051/0004-6361/202140316",
    "arxiv": "2102.09238",
-   "citations": 107,
+   "citations": 108,
    "doctype": "article"
   },
   {
@@ -418,7 +418,7 @@
    "page": "e1701634",
    "doi": "10.1126/sciadv.1701634",
    "arxiv": "1710.06796",
-   "citations": 108,
+   "citations": 109,
    "doctype": "article"
   },
   {
@@ -722,6 +722,63 @@
  ],
  "coauthor": [
   {
+   "bibcode": "2026A&A...715A.417P",
+   "title": "Unveiling the nonthermal environments of NGC 3411 and NGC 5903 through new MeerKAT observations",
+   "authors": [
+    "Pasini, T.",
+    "De Gasperin, F.",
+    "O'Sullivan, E.",
+    "Brüggen, M.",
+    "Gaspari, M.",
+    "Kolokythas, K.",
+    "Bulbul, E.",
+    "Bahar, Y. E."
+   ],
+   "year": "2026",
+   "pub": "Astronomy and Astrophysics",
+   "volume": "715",
+   "page": "A417",
+   "doi": "10.1051/0004-6361/202662779",
+   "arxiv": null,
+   "citations": 0,
+   "doctype": "article"
+  },
+  {
+   "bibcode": "2026A&A...715A.363U",
+   "title": "The MIni-Halos in MIni-Clusters (MIMIC) project: New insights into the origin of mini-halos from a LOFAR, uGMRT, and MeerKAT study of diffuse radio emission in Abell 496 and ZwCl 235",
+   "authors": [
+    "Ubertosi, F.",
+    "Giacintucci, S.",
+    "Botteon, A.",
+    "Bonafede, A.",
+    "Pasini, T.",
+    "Balboni, M.",
+    "Biava, N.",
+    "Brunetti, G.",
+    "Clarke, T.",
+    "Cuciti, V.",
+    "de Gasperin, F.",
+    "Domínguez-Fernández, P.",
+    "Edler, H.",
+    "Gastaldello, F.",
+    "Gitti, M.",
+    "Kolokythas, K.",
+    "Pignataro, G. V.",
+    "Riseley, C. J.",
+    "van Weeren, R. J.",
+    "Venturi, T.",
+    "Zuhone, J."
+   ],
+   "year": "2026",
+   "pub": "Astronomy and Astrophysics",
+   "volume": "715",
+   "page": "A363",
+   "doi": "10.1051/0004-6361/202660664",
+   "arxiv": null,
+   "citations": 0,
+   "doctype": "article"
+  },
+  {
    "bibcode": "2026A&A...715A.127B",
    "title": "The Treble Clef radio phoenix and its old nonthermal filaments",
    "authors": [
@@ -982,7 +1039,7 @@
    "page": "A1",
    "doi": "10.1051/0004-6361/202557942",
    "arxiv": null,
-   "citations": 2,
+   "citations": 3,
    "doctype": "article"
   },
   {
@@ -1074,7 +1131,7 @@
    "page": "A368",
    "doi": "10.1051/0004-6361/202557927",
    "arxiv": "2601.13316",
-   "citations": 2,
+   "citations": 3,
    "doctype": "article"
   },
   {
@@ -1190,7 +1247,7 @@
    "page": "A198",
    "doi": "10.1051/0004-6361/202557749",
    "arxiv": "2602.15949",
-   "citations": 79,
+   "citations": 87,
    "doctype": "article"
   },
   {
@@ -1220,7 +1277,7 @@
    "page": "stag054",
    "doi": "10.1093/mnras/stag054",
    "arxiv": "2601.16288",
-   "citations": 10,
+   "citations": 12,
    "doctype": "article"
   },
   {
@@ -1292,7 +1349,7 @@
     "Cao, Hongmin"
    ],
    "year": "2026",
-   "pub": "Advancing Astrophysics with the SKA I",
+   "pub": "Advancing Astrophysics with the SKA - II",
    "volume": "",
    "page": "182",
    "doi": "10.48550/arXiv.2606.28304",
@@ -1317,7 +1374,7 @@
     "Anand, Nasmi S."
    ],
    "year": "2026",
-   "pub": "Advancing Astrophysics with the SKA I",
+   "pub": "Advancing Astrophysics with the SKA - II",
    "volume": "",
    "page": "131",
    "doi": "10.48550/arXiv.2606.24738",
@@ -1401,7 +1458,7 @@
    "page": "1638",
    "doi": "10.1093/mnras/staf1499",
    "arxiv": "2509.05442",
-   "citations": 13,
+   "citations": 15,
    "doctype": "article"
   },
   {
@@ -1524,7 +1581,7 @@
    "page": "A80",
    "doi": "10.1051/0004-6361/202452930",
    "arxiv": "2501.04093",
-   "citations": 30,
+   "citations": 31,
    "doctype": "article"
   },
   {
@@ -1664,7 +1721,7 @@
    "page": "A347",
    "doi": "10.1051/0004-6361/202348103",
    "arxiv": "2309.16560",
-   "citations": 14,
+   "citations": 15,
    "doctype": "article"
   },
   {
@@ -1737,7 +1794,7 @@
    "page": "537",
    "doi": "10.1038/s41586-024-07879-y",
    "arxiv": "2411.08630",
-   "citations": 71,
+   "citations": 73,
    "doctype": "article"
   },
   {
@@ -1766,7 +1823,7 @@
    "page": "A218",
    "doi": "10.1051/0004-6361/202450697",
    "arxiv": "2406.12005",
-   "citations": 16,
+   "citations": 17,
    "doctype": "article"
   },
   {
@@ -1934,7 +1991,7 @@
    "page": "A82",
    "doi": "10.1051/0004-6361/202348045",
    "arxiv": "2403.09802",
-   "citations": 35,
+   "citations": 38,
    "doctype": "article"
   },
   {
@@ -2248,7 +2305,7 @@
    "page": "A30",
    "doi": "10.1051/0004-6361/202346755",
    "arxiv": "2305.04564",
-   "citations": 37,
+   "citations": 38,
    "doctype": "article"
   },
   {
@@ -2314,7 +2371,7 @@
    "page": "A151",
    "doi": "10.1051/0004-6361/202347333",
    "arxiv": "2309.00102",
-   "citations": 99,
+   "citations": 101,
    "doctype": "article"
   },
   {
@@ -2347,7 +2404,7 @@
    "page": "A133",
    "doi": "10.1051/0004-6361/202347245",
    "arxiv": "2308.07603",
-   "citations": 32,
+   "citations": 34,
    "doctype": "article"
   },
   {
@@ -2386,7 +2443,7 @@
    "page": "A92",
    "doi": "10.1051/0004-6361/202346812",
    "arxiv": "2306.12751",
-   "citations": 18,
+   "citations": 20,
    "doctype": "article"
   },
   {
@@ -2495,7 +2552,7 @@
    "page": "A43",
    "doi": "10.1051/0004-6361/202244876",
    "arxiv": "2301.08052",
-   "citations": 46,
+   "citations": 48,
    "doctype": "article"
   },
   {
@@ -2556,7 +2613,7 @@
    "page": "A21",
    "doi": "10.1051/0004-6361/202245223",
    "arxiv": "2212.06585",
-   "citations": 15,
+   "citations": 16,
    "doctype": "article"
   },
   {
@@ -2607,7 +2664,7 @@
    "page": "eabq7623",
    "doi": "10.1126/sciadv.abq7623",
    "arxiv": "2211.01493",
-   "citations": 74,
+   "citations": 76,
    "doctype": "article"
   },
   {
@@ -2682,7 +2739,7 @@
    "page": "911",
    "doi": "10.1038/s41586-022-05149-3",
    "arxiv": "2209.13617",
-   "citations": 70,
+   "citations": 72,
    "doctype": "article"
   },
   {
@@ -2779,7 +2836,7 @@
    "page": "A83",
    "doi": "10.1051/0004-6361/202142878",
    "arxiv": "2204.00635",
-   "citations": 56,
+   "citations": 58,
    "doctype": "article"
   },
   {
@@ -2858,7 +2915,7 @@
    "page": "218",
    "doi": "10.3847/1538-4357/ac721d",
    "arxiv": "2203.01958",
-   "citations": 85,
+   "citations": 87,
    "doctype": "article"
   },
   {
@@ -2889,7 +2946,7 @@
    "page": "A105",
    "doi": "10.1051/0004-6361/202243833",
    "arxiv": "2205.12281",
-   "citations": 22,
+   "citations": 23,
    "doctype": "article"
   },
   {
@@ -2961,7 +3018,7 @@
    "page": "A78",
    "doi": "10.1051/0004-6361/202143020",
    "arxiv": "2202.11720",
-   "citations": 114,
+   "citations": 116,
    "doctype": "article"
   },
   {
@@ -3027,7 +3084,7 @@
    "page": "A20",
    "doi": "10.1051/0004-6361/202142549",
    "arxiv": "2111.15517",
-   "citations": 26,
+   "citations": 27,
    "doctype": "article"
   },
   {
@@ -3147,7 +3204,7 @@
    "page": "A1",
    "doi": "10.1051/0004-6361/202142484",
    "arxiv": "2202.11733",
-   "citations": 583,
+   "citations": 592,
    "doctype": "article"
   },
   {
@@ -3377,7 +3434,7 @@
    "page": "A1",
    "doi": "10.1051/0004-6361/202140649",
    "arxiv": "2108.07283",
-   "citations": 100,
+   "citations": 101,
    "doctype": "article"
   },
   {
@@ -3542,7 +3599,7 @@
    "page": "A56",
    "doi": "10.1051/0004-6361/202141488",
    "arxiv": "2111.05673",
-   "citations": 167,
+   "citations": 170,
    "doctype": "article"
   },
   {
@@ -3593,7 +3650,7 @@
    "page": "A43",
    "doi": "10.1051/0004-6361/202140486",
    "arxiv": "2102.01709",
-   "citations": 205,
+   "citations": 207,
    "doctype": "article"
   },
   {
@@ -3629,7 +3686,7 @@
    "page": "1261",
    "doi": "10.1038/s41550-021-01491-0",
    "arxiv": "2110.09189",
-   "citations": 67,
+   "citations": 68,
    "doctype": "article"
   },
   {
@@ -3658,7 +3715,7 @@
    "page": "1233",
    "doi": "10.1038/s41550-021-01483-0",
    "arxiv": "2110.03713",
-   "citations": 121,
+   "citations": 123,
    "doctype": "article"
   },
   {
@@ -3692,7 +3749,7 @@
    "page": "3995",
    "doi": "10.1093/mnras/stab2840",
    "arxiv": "2110.01629",
-   "citations": 56,
+   "citations": 58,
    "doctype": "article"
   },
   {
@@ -3723,7 +3780,7 @@
    "page": "A154",
    "doi": "10.1051/0004-6361/202141428",
    "arxiv": "2106.00679",
-   "citations": 27,
+   "citations": 28,
    "doctype": "article"
   },
   {
@@ -3800,7 +3857,7 @@
    "page": "72",
    "doi": "10.3847/1538-4357/ac0d00",
    "arxiv": "2010.02226",
-   "citations": 31,
+   "citations": 32,
    "doctype": "article"
   },
   {
@@ -3827,7 +3884,7 @@
    "page": "4762",
    "doi": "10.1093/mnras/stab1443",
    "arxiv": "2105.11906",
-   "citations": 20,
+   "citations": 21,
    "doctype": "article"
   },
   {
@@ -3847,7 +3904,7 @@
    "page": "2628",
    "doi": "10.1093/mnras/stab1451",
    "arxiv": "2105.08727",
-   "citations": 26,
+   "citations": 27,
    "doctype": "article"
   },
   {
@@ -3901,7 +3958,7 @@
    "page": "A115",
    "doi": "10.1051/0004-6361/202039826",
    "arxiv": "2011.02387",
-   "citations": 178,
+   "citations": 182,
    "doctype": "article"
   },
   {
@@ -4027,7 +4084,7 @@
    "page": "2518",
    "doi": "10.1093/mnras/stab218",
    "arxiv": "2101.09302",
-   "citations": 53,
+   "citations": 54,
    "doctype": "article"
   },
   {
@@ -4126,7 +4183,7 @@
    "page": "A1",
    "doi": "10.1051/0004-6361/202038804",
    "arxiv": "2011.08328",
-   "citations": 255,
+   "citations": 257,
    "doctype": "article"
   },
   {
@@ -4151,7 +4208,7 @@
    "page": "A51",
    "doi": "10.1051/0004-6361/202039208",
    "arxiv": "2101.01641",
-   "citations": 85,
+   "citations": 87,
    "doctype": "article"
   },
   {
@@ -4213,7 +4270,7 @@
    "page": "A5",
    "doi": "10.1051/0004-6361/202039724",
    "arxiv": "2101.05585",
-   "citations": 47,
+   "citations": 48,
    "doctype": "article"
   },
   {
@@ -4291,7 +4348,7 @@
    "page": "268",
    "doi": "10.1038/s41550-020-01244-5",
    "arxiv": "2011.01628",
-   "citations": 64,
+   "citations": 65,
    "doctype": "article"
   },
   {
@@ -4350,7 +4407,7 @@
    "page": "3821",
    "doi": "10.1093/mnras/staa3023",
    "arxiv": "2009.13346",
-   "citations": 70,
+   "citations": 72,
    "doctype": "article"
   },
   {
@@ -4540,7 +4597,7 @@
    "page": "93",
    "doi": "10.3847/1538-4357/ab9a2f",
    "arxiv": "2006.04808",
-   "citations": 96,
+   "citations": 98,
    "doctype": "article"
   },
   {
@@ -4698,7 +4755,7 @@
    "page": "253",
    "doi": "10.3847/1538-3881/ab4f80",
    "arxiv": "1911.02943",
-   "citations": 14,
+   "citations": 15,
    "doctype": "article"
   },
   {
@@ -4788,7 +4845,7 @@
    "page": "69",
    "doi": "10.3847/1538-4357/ab2f90",
    "arxiv": "1806.10619",
-   "citations": 79,
+   "citations": 80,
    "doctype": "article"
   },
   {
@@ -4919,7 +4976,7 @@
    "page": "981",
    "doi": "10.1126/science.aat7500",
    "arxiv": "1906.07584",
-   "citations": 170,
+   "citations": 171,
    "doctype": "article"
   },
   {
@@ -4994,7 +5051,7 @@
    "page": "16",
    "doi": "10.1007/s11214-019-0584-z",
    "arxiv": "1901.04496",
-   "citations": 592,
+   "citations": 600,
    "doctype": "article"
   },
   {
@@ -5145,7 +5202,7 @@
    "page": "A20",
    "doi": "10.1051/0004-6361/201833900",
    "arxiv": "1811.09713",
-   "citations": 54,
+   "citations": 55,
    "doctype": "article"
   },
   {
@@ -5217,7 +5274,7 @@
    "page": "A17",
    "doi": "10.1051/0004-6361/201833883",
    "arxiv": "1811.05528",
-   "citations": 232,
+   "citations": 234,
    "doctype": "article"
   },
   {
@@ -5254,7 +5311,7 @@
    "page": "A12",
    "doi": "10.1051/0004-6361/201833893",
    "arxiv": "1811.07943",
-   "citations": 175,
+   "citations": 176,
    "doctype": "article"
   },
   {
@@ -5451,7 +5508,7 @@
    "page": "A1",
    "doi": "10.1051/0004-6361/201833559",
    "arxiv": "1811.07926",
-   "citations": 606,
+   "citations": 610,
    "doctype": "article"
   },
   {
@@ -5561,7 +5618,7 @@
    "page": "2234",
    "doi": "10.1093/mnras/sty1125",
    "arxiv": "1805.01900",
-   "citations": 58,
+   "citations": 59,
    "doctype": "article"
   },
   {
@@ -5625,7 +5682,7 @@
    "page": "885",
    "doi": "10.1093/mnras/sty1102",
    "arxiv": "1804.09187",
-   "citations": 62,
+   "citations": 63,
    "doctype": "article"
   },
   {
@@ -5791,7 +5848,7 @@
    "page": "A110",
    "doi": "10.1051/0004-6361/201732411",
    "arxiv": "1801.04887",
-   "citations": 42,
+   "citations": 44,
    "doctype": "article"
   },
   {
@@ -5989,7 +6046,7 @@
    "page": "3536",
    "doi": "10.1093/mnras/stx2568",
    "arxiv": "1708.08928",
-   "citations": 75,
+   "citations": 76,
    "doctype": "article"
   },
   {
@@ -6107,7 +6164,7 @@
    "page": "636",
    "doi": "10.1093/mnras/stx1977",
    "arxiv": "1708.00301",
-   "citations": 31,
+   "citations": 30,
    "doctype": "article"
   },
   {
@@ -6173,7 +6230,7 @@
    "page": "136",
    "doi": "10.3847/1538-4357/aa8ad2",
    "arxiv": "1709.00183",
-   "citations": 69,
+   "citations": 72,
    "doctype": "article"
   },
   {
@@ -6237,7 +6294,7 @@
    "page": "3468",
    "doi": "10.1093/mnras/stx1040",
    "arxiv": "1704.06268",
-   "citations": 149,
+   "citations": 152,
    "doctype": "article"
   },
   {
@@ -6391,7 +6448,7 @@
    "page": "A104",
    "doi": "10.1051/0004-6361/201629313",
    "arxiv": "1611.02700",
-   "citations": 680,
+   "citations": 683,
    "doctype": "article"
   },
   {
@@ -6705,7 +6762,7 @@
    "page": "2385",
    "doi": "10.1093/mnras/stw1056",
    "arxiv": "1605.01531",
-   "citations": 236,
+   "citations": 237,
    "doctype": "article"
   },
   {
@@ -7040,7 +7097,7 @@
    "page": "2",
    "doi": "10.3847/0067-0049/223/1/2",
    "arxiv": "1601.05422",
-   "citations": 258,
+   "citations": 261,
    "doctype": "article"
   },
   {
@@ -7826,7 +7883,7 @@
    "page": "A90",
    "doi": "10.1051/0004-6361/201424504",
    "arxiv": "1406.7242",
-   "citations": 90,
+   "citations": 91,
    "doctype": "article"
   },
   {
@@ -8461,7 +8518,7 @@
    "page": "A67",
    "doi": "10.1051/0004-6361/201423936",
    "arxiv": "1407.4385",
-   "citations": 77,
+   "citations": 78,
    "doctype": "article"
   },
   {
@@ -8749,7 +8806,7 @@
    "page": "A98",
    "doi": "10.1051/0004-6361/201322683",
    "arxiv": "1311.1399",
-   "citations": 130,
+   "citations": 132,
    "doctype": "article"
   },
   {
@@ -9158,7 +9215,7 @@
    "page": "A2",
    "doi": "10.1051/0004-6361/201220873",
    "arxiv": "1305.3550",
-   "citations": 2606,
+   "citations": 2627,
    "doctype": "article"
   },
   {
@@ -9685,7 +9742,7 @@
    "page": "436",
    "doi": "10.1126/science.1230960",
    "arxiv": "1302.0203",
-   "citations": 135,
+   "citations": 136,
    "doctype": "article"
   },
   {
