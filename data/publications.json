@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "metrics": {
   "refereed_papers": 226,
   "first_author_papers": 23,
   "coauthor_papers": 203,
-  "citations": 15918,
+  "citations": 15926,
   "h_index": 63
  },
  "first_author": [
@@ -29,7 +29,7 @@
    "page": "A154",
    "doi": "10.1051/0004-6361/202658988",
    "arxiv": "2602.18294",
-   "citations": 6,
+   "citations": 5,
    "doctype": "article"
   },
   {
@@ -118,7 +118,7 @@
    "page": "A165",
    "doi": "10.1051/0004-6361/202245389",
    "arxiv": "2301.12724",
-   "citations": 59,
+   "citations": 58,
    "doctype": "article"
   },
   {
@@ -146,7 +146,7 @@
    "page": "A146",
    "doi": "10.1051/0004-6361/202142658",
    "arxiv": "2111.06940",
-   "citations": 76,
+   "citations": 77,
    "doctype": "article"
   },
   {
@@ -201,7 +201,7 @@
    "page": "A104",
    "doi": "10.1051/0004-6361/202140316",
    "arxiv": "2102.09238",
-   "citations": 108,
+   "citations": 107,
    "doctype": "article"
   },
   {
@@ -418,7 +418,7 @@
    "page": "e1701634",
    "doi": "10.1126/sciadv.1701634",
    "arxiv": "1710.06796",
-   "citations": 109,
+   "citations": 108,
    "doctype": "article"
   },
   {
@@ -739,7 +739,7 @@
    "volume": "715",
    "page": "A417",
    "doi": "10.1051/0004-6361/202662779",
-   "arxiv": null,
+   "arxiv": "2610.36170",
    "citations": 0,
    "doctype": "article"
   },
@@ -774,8 +774,8 @@
    "volume": "715",
    "page": "A363",
    "doi": "10.1051/0004-6361/202660664",
-   "arxiv": null,
-   "citations": 0,
+   "arxiv": "2610.28756",
+   "citations": 1,
    "doctype": "article"
   },
   {
@@ -1247,7 +1247,7 @@
    "page": "A198",
    "doi": "10.1051/0004-6361/202557749",
    "arxiv": "2602.15949",
-   "citations": 87,
+   "citations": 86,
    "doctype": "article"
   },
   {
@@ -1277,7 +1277,7 @@
    "page": "stag054",
    "doi": "10.1093/mnras/stag054",
    "arxiv": "2601.16288",
-   "citations": 12,
+   "citations": 11,
    "doctype": "article"
   },
   {
@@ -1608,7 +1608,7 @@
    "page": "A41",
    "doi": "10.1051/0004-6361/202453003",
    "arxiv": "2502.08713",
-   "citations": 6,
+   "citations": 7,
    "doctype": "article"
   },
   {
@@ -1823,7 +1823,7 @@
    "page": "A218",
    "doi": "10.1051/0004-6361/202450697",
    "arxiv": "2406.12005",
-   "citations": 17,
+   "citations": 16,
    "doctype": "article"
   },
   {
@@ -1991,7 +1991,7 @@
    "page": "A82",
    "doi": "10.1051/0004-6361/202348045",
    "arxiv": "2403.09802",
-   "citations": 38,
+   "citations": 36,
    "doctype": "article"
   },
   {
@@ -2061,7 +2061,7 @@
    "page": "38",
    "doi": "10.3847/1538-4357/ad29fa",
    "arxiv": "2309.01716",
-   "citations": 19,
+   "citations": 20,
    "doctype": "article"
   },
   {
@@ -2176,7 +2176,7 @@
    "page": "A149",
    "doi": "10.1051/0004-6361/202348301",
    "arxiv": "2311.01904",
-   "citations": 20,
+   "citations": 21,
    "doctype": "article"
   },
   {
@@ -2371,7 +2371,7 @@
    "page": "A151",
    "doi": "10.1051/0004-6361/202347333",
    "arxiv": "2309.00102",
-   "citations": 101,
+   "citations": 100,
    "doctype": "article"
   },
   {
@@ -2710,7 +2710,7 @@
    "page": "A3",
    "doi": "10.1051/0004-6361/202243737",
    "arxiv": "2207.11040",
-   "citations": 34,
+   "citations": 35,
    "doctype": "article"
   },
   {
@@ -2915,7 +2915,7 @@
    "page": "218",
    "doi": "10.3847/1538-4357/ac721d",
    "arxiv": "2203.01958",
-   "citations": 87,
+   "citations": 86,
    "doctype": "article"
   },
   {
@@ -3018,7 +3018,7 @@
    "page": "A78",
    "doi": "10.1051/0004-6361/202143020",
    "arxiv": "2202.11720",
-   "citations": 116,
+   "citations": 115,
    "doctype": "article"
   },
   {
@@ -3084,7 +3084,7 @@
    "page": "A20",
    "doi": "10.1051/0004-6361/202142549",
    "arxiv": "2111.15517",
-   "citations": 27,
+   "citations": 26,
    "doctype": "article"
   },
   {
@@ -3204,7 +3204,7 @@
    "page": "A1",
    "doi": "10.1051/0004-6361/202142484",
    "arxiv": "2202.11733",
-   "citations": 592,
+   "citations": 597,
    "doctype": "article"
   },
   {
@@ -3599,7 +3599,7 @@
    "page": "A56",
    "doi": "10.1051/0004-6361/202141488",
    "arxiv": "2111.05673",
-   "citations": 170,
+   "citations": 172,
    "doctype": "article"
   },
   {
@@ -3650,7 +3650,7 @@
    "page": "A43",
    "doi": "10.1051/0004-6361/202140486",
    "arxiv": "2102.01709",
-   "citations": 207,
+   "citations": 208,
    "doctype": "article"
   },
   {
@@ -3749,7 +3749,7 @@
    "page": "3995",
    "doi": "10.1093/mnras/stab2840",
    "arxiv": "2110.01629",
-   "citations": 58,
+   "citations": 57,
    "doctype": "article"
   },
   {
@@ -3958,7 +3958,7 @@
    "page": "A115",
    "doi": "10.1051/0004-6361/202039826",
    "arxiv": "2011.02387",
-   "citations": 182,
+   "citations": 180,
    "doctype": "article"
   },
   {
@@ -4183,7 +4183,7 @@
    "page": "A1",
    "doi": "10.1051/0004-6361/202038804",
    "arxiv": "2011.08328",
-   "citations": 257,
+   "citations": 258,
    "doctype": "article"
   },
   {
@@ -4208,7 +4208,7 @@
    "page": "A51",
    "doi": "10.1051/0004-6361/202039208",
    "arxiv": "2101.01641",
-   "citations": 87,
+   "citations": 88,
    "doctype": "article"
   },
   {
@@ -4234,7 +4234,7 @@
    "page": "A50",
    "doi": "10.1051/0004-6361/202039206",
    "arxiv": "2101.01640",
-   "citations": 42,
+   "citations": 43,
    "doctype": "article"
   },
   {
@@ -4270,7 +4270,7 @@
    "page": "A5",
    "doi": "10.1051/0004-6361/202039724",
    "arxiv": "2101.05585",
-   "citations": 48,
+   "citations": 47,
    "doctype": "article"
   },
   {
@@ -4348,7 +4348,7 @@
    "page": "268",
    "doi": "10.1038/s41550-020-01244-5",
    "arxiv": "2011.01628",
-   "citations": 65,
+   "citations": 66,
    "doctype": "article"
   },
   {
@@ -5274,7 +5274,7 @@
    "page": "A17",
    "doi": "10.1051/0004-6361/201833883",
    "arxiv": "1811.05528",
-   "citations": 234,
+   "citations": 235,
    "doctype": "article"
   },
   {
@@ -5508,7 +5508,7 @@
    "page": "A1",
    "doi": "10.1051/0004-6361/201833559",
    "arxiv": "1811.07926",
-   "citations": 610,
+   "citations": 611,
    "doctype": "article"
   },
   {
@@ -5618,7 +5618,7 @@
    "page": "2234",
    "doi": "10.1093/mnras/sty1125",
    "arxiv": "1805.01900",
-   "citations": 59,
+   "citations": 60,
    "doctype": "article"
   },
   {
@@ -5682,7 +5682,7 @@
    "page": "885",
    "doi": "10.1093/mnras/sty1102",
    "arxiv": "1804.09187",
-   "citations": 63,
+   "citations": 62,
    "doctype": "article"
   },
   {
@@ -5848,7 +5848,7 @@
    "page": "A110",
    "doi": "10.1051/0004-6361/201732411",
    "arxiv": "1801.04887",
-   "citations": 44,
+   "citations": 43,
    "doctype": "article"
   },
   {
@@ -6088,7 +6088,7 @@
    "page": "3605",
    "doi": "10.1093/mnras/stx2197",
    "arxiv": "1708.07125",
-   "citations": 35,
+   "citations": 36,
    "doctype": "article"
   },
   {
@@ -6230,7 +6230,7 @@
    "page": "136",
    "doi": "10.3847/1538-4357/aa8ad2",
    "arxiv": "1709.00183",
-   "citations": 72,
+   "citations": 71,
    "doctype": "article"
   },
   {
@@ -6294,7 +6294,7 @@
    "page": "3468",
    "doi": "10.1093/mnras/stx1040",
    "arxiv": "1704.06268",
-   "citations": 152,
+   "citations": 150,
    "doctype": "article"
   },
   {
@@ -6448,7 +6448,7 @@
    "page": "A104",
    "doi": "10.1051/0004-6361/201629313",
    "arxiv": "1611.02700",
-   "citations": 683,
+   "citations": 685,
    "doctype": "article"
   },
   {
@@ -6540,7 +6540,7 @@
    "page": "3143",
    "doi": "10.1093/mnras/stw2105",
    "arxiv": "2103.16961",
-   "citations": 67,
+   "citations": 69,
    "doctype": "article"
   },
   {
@@ -7097,7 +7097,7 @@
    "page": "2",
    "doi": "10.3847/0067-0049/223/1/2",
    "arxiv": "1601.05422",
-   "citations": 261,
+   "citations": 260,
    "doctype": "article"
   },
   {
@@ -9000,7 +9000,7 @@
    "page": "A72",
    "doi": "10.1051/0004-6361/201322013",
    "arxiv": "1308.2804",
-   "citations": 99,
+   "citations": 100,
    "doctype": "article"
   },
   {
@@ -9215,7 +9215,7 @@
    "page": "A2",
    "doi": "10.1051/0004-6361/201220873",
    "arxiv": "1305.3550",
-   "citations": 2627,
+   "citations": 2630,
    "doctype": "article"
   },
   {
@@ -9742,7 +9742,7 @@
    "page": "436",
    "doi": "10.1126/science.1230960",
    "arxiv": "1302.0203",
-   "citations": 136,
+   "citations": 137,
    "doctype": "article"
   },
   {
