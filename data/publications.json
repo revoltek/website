@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "metrics": {
-  "refereed_papers": 226,
+  "refereed_papers": 227,
   "first_author_papers": 23,
-  "coauthor_papers": 203,
-  "citations": 15947,
+  "coauthor_papers": 204,
+  "citations": 15955,
   "h_index": 63
  },
  "first_author": [
@@ -29,7 +29,7 @@
    "page": "A154",
    "doi": "10.1051/0004-6361/202658988",
    "arxiv": "2602.18294",
-   "citations": 6,
+   "citations": 5,
    "doctype": "article"
   },
   {
@@ -218,7 +218,7 @@
    "page": "A157",
    "doi": "10.1051/0004-6361/202038746",
    "arxiv": "2011.05696",
-   "citations": 23,
+   "citations": 25,
    "doctype": "article"
   },
   {
@@ -722,6 +722,30 @@
  ],
  "coauthor": [
   {
+   "bibcode": "2026A&A...716A..24E",
+   "title": "Coherent radio emission at 45MHz from the nearby planet-hosting star GJ 725A",
+   "authors": [
+    "Edler, H. W.",
+    "Callingham, J. R.",
+    "Davis, I.",
+    "Cordun, C.",
+    "de Gasperin, F.",
+    "Le, H. L.",
+    "Pope, B. J. S.",
+    "Vedantham, H. K.",
+    "van Weeren, R. J.",
+    "Zarka, P."
+   ],
+   "year": "2026",
+   "pub": "Astronomy and Astrophysics",
+   "volume": "716",
+   "page": "A24",
+   "doi": "10.1051/0004-6361/202662585",
+   "arxiv": null,
+   "citations": 0,
+   "doctype": "article"
+  },
+  {
    "bibcode": "2026A&A...715A.417P",
    "title": "Unveiling the nonthermal environments of NGC 3411 and NGC 5903 through new MeerKAT observations",
    "authors": [
@@ -836,7 +860,7 @@
    "page": "A95",
    "doi": "10.1051/0004-6361/202661381",
    "arxiv": "2610.04698",
-   "citations": 1,
+   "citations": 2,
    "doctype": "article"
   },
   {
@@ -1247,7 +1271,7 @@
    "page": "A198",
    "doi": "10.1051/0004-6361/202557749",
    "arxiv": "2602.15949",
-   "citations": 87,
+   "citations": 89,
    "doctype": "article"
   },
   {
@@ -1304,7 +1328,7 @@
    "page": "A240",
    "doi": "10.1051/0004-6361/202558007",
    "arxiv": "2512.15660",
-   "citations": 3,
+   "citations": 2,
    "doctype": "article"
   },
   {
@@ -1930,7 +1954,7 @@
    "page": "A175",
    "doi": "10.1051/0004-6361/202348002",
    "arxiv": "2405.09384",
-   "citations": 14,
+   "citations": 15,
    "doctype": "article"
   },
   {
@@ -2475,7 +2499,7 @@
    "page": "A24",
    "doi": "10.1051/0004-6361/202346458",
    "arxiv": "2306.04513",
-   "citations": 23,
+   "citations": 24,
    "doctype": "article"
   },
   {
@@ -3599,7 +3623,7 @@
    "page": "A56",
    "doi": "10.1051/0004-6361/202141488",
    "arxiv": "2111.05673",
-   "citations": 172,
+   "citations": 171,
    "doctype": "article"
   },
   {
@@ -3715,7 +3739,7 @@
    "page": "1233",
    "doi": "10.1038/s41550-021-01483-0",
    "arxiv": "2110.03713",
-   "citations": 123,
+   "citations": 125,
    "doctype": "article"
   },
   {
@@ -3921,7 +3945,7 @@
    "page": "A37",
    "doi": "10.1051/0004-6361/202140465",
    "arxiv": "2105.04636",
-   "citations": 26,
+   "citations": 27,
    "doctype": "article"
   },
   {
@@ -4407,7 +4431,7 @@
    "page": "3821",
    "doi": "10.1093/mnras/staa3023",
    "arxiv": "2009.13346",
-   "citations": 72,
+   "citations": 73,
    "doctype": "article"
   },
   {
@@ -4669,7 +4693,7 @@
    "page": "10",
    "doi": "10.1051/swsc/2020010",
    "arxiv": "2003.04013",
-   "citations": 37,
+   "citations": 38,
    "doctype": "article"
   },
   {
@@ -5029,7 +5053,7 @@
    "page": "126",
    "doi": "10.3847/1538-3881/aaff62",
    "arxiv": "1901.05480",
-   "citations": 56,
+   "citations": 55,
    "doctype": "article"
   },
   {
@@ -5051,7 +5075,7 @@
    "page": "16",
    "doi": "10.1007/s11214-019-0584-z",
    "arxiv": "1901.04496",
-   "citations": 601,
+   "citations": 600,
    "doctype": "article"
   },
   {
@@ -7883,7 +7907,7 @@
    "page": "A90",
    "doi": "10.1051/0004-6361/201424504",
    "arxiv": "1406.7242",
-   "citations": 91,
+   "citations": 92,
    "doctype": "article"
   },
   {
@@ -8898,7 +8922,7 @@
    "page": "584",
    "doi": "10.1093/mnras/stt1337",
    "arxiv": "1307.5580",
-   "citations": 19,
+   "citations": 20,
    "doctype": "article"
   },
   {
@@ -9215,7 +9239,7 @@
    "page": "A2",
    "doi": "10.1051/0004-6361/201220873",
    "arxiv": "1305.3550",
-   "citations": 2634,
+   "citations": 2633,
    "doctype": "article"
   },
   {
